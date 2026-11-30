@@ -93,10 +93,11 @@ Those three belong to the July 27B battery. They are not the Cold Iron runner.
 
 ## Conducted tests
 
-Newest first. 96 write-ups. Open the entry for the suite label and any checked-in artifacts. Open the post before you cite a number past the published line.
+Newest first. 104 write-ups. Open the entry for the suite label and any checked-in artifacts. Open the post before you cite a number past the published line.
 
 | Date | Test | Suite | Published line | Write-up |
 | --- | --- | --- | --- | --- |
+| 2026-11-30 | [Step 5 Preview wrote a night page called Aetheria](published/2026-11-30-step-5-preview-aetheria-frontier-one-shot.md) | One-shot, 81-byte brief, reasoning effort unset. Not Cold Iron. | Open the dark page Step 5 Preview returned in 83 seconds. The first button in the still reads CONNECT, and it has no aria-label. The HTML file is below. | [post](https://www.smfclearinghouse.com/blog/2026-11-30-step-5-preview-aetheria-frontier-one-shot) |
 | 2026-11-25 | [Keep the richer sailing game](published/2026-11-25-inkling-2-mini-sailing-game.md) | One frozen sailing prompt, thinking off and thinking on, n=3 each. Not Cold Iron. | We asked Inkling 2 Mini for a simple sailing game, thinking off and thinking on, three runs each. The richer picture is the game. The faster file looks cheap. | [raw](benchmarks/thinkingmachines-inkling-2-mini/sailing/) |
 | 2026-11-19 | [Gemini 4 Neon: biggest one-shot of the series (53.9 KB AETHERIUM, $0.30) — then 105/157 (66.9%) on Cold Iron at catalog defaults, the cap fight explained.](published/2026-11-19-gemini-4-neon-oneshot-aetherium.md) | One-shot + Cold Iron strict_v01 (157), defaults arm | 53,898-byte HTML, $0.3035, 168.6 s; 105/157, 0 errors, $6.44 | [raw](benchmarks/gemini-4-neon/) |
 | 2026-11-18 | [Eight-model OpenRouter showdown: Gemini 4 Hydrogen tops Cold Iron at 151/157 (96.2%); Astra Pro 95.5%, Sol Pro 94.9%, Carbon 93.6% on n=1; Fable 5.2 90.9% (n=3); Hy4 Flash runs the full 157 for $0.013. One-shot costs from $0.004 (Hy4) to $3.01 (Fable).](published/2026-11-18-eight-model-showdown.md) | Cold Iron (`strict_v01`, 157) + OneShot, 8 models, analogue arms labeled per row (effort=low where providers 400 disable) | [Cold Iron board](https://www.smfclearinghouse.com/blog/2026-11-18-eight-model-cold-iron-showdown) · [OneShot](https://www.smfclearinghouse.com/blog/2026-11-18-eight-model-oneshot-showdown) | [results](benchmarks/eight-model-showdown-2026-11-18/) |
