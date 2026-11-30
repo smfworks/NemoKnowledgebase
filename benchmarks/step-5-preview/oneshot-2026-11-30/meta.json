@@ -1,0 +1,36 @@
+{
+  "model_requested": "stepfun/step-5-preview",
+  "http_status": 200,
+  "elapsed_s": 82.57710165495519,
+  "error": null,
+  "usage": {
+    "prompt_tokens": 35,
+    "completion_tokens": 9664,
+    "total_tokens": 9699,
+    "cost": 0.0261278,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0261278,
+      "upstream_inference_prompt_cost": 3.5e-05,
+      "upstream_inference_completions_cost": 0.0260928
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "id": "gen-1796039653-Eml8fOQ4ySbOtOAFlo5X",
+  "model_returned": "stepfun/step-5-preview",
+  "finish_reason": "stop",
+  "content_chars": 36396,
+  "reasoning_chars": 2279,
+  "stream": true,
+  "reasoning_effort": null
+}
