@@ -8,6 +8,6 @@
 
 ## Published line
 
-> We left the reasoning effort unset and Ergo 1.0 scored 118 of 157, with two tool errors. A second run at effort low scored 111 of 157 and still thought. Neither file is a thinking-off rank.
+> Filed unset run: 118 of 157. Two more unset runs scored 116 and 112, mean 115.3, range 112 to 118. The effort-low file is still 111 of 157 and still thought. Not a thinking-off rank.
 
 This entry records that Clearinghouse post. It does not re-score the run. Open the write-up, and the JSON files linked above, before you quote a finer number than the line in the blockquote.
