@@ -1,0 +1,19 @@
+{
+  "model": "amazon/ergo-1.0",
+  "when": "2026-12-01T13:40-05:00",
+  "catalog_created_utc": "2026-12-01T17:50:13+00:00",
+  "key_usage_before_scored_runs": 450.017006036,
+  "note": "True reasoning-off is refused. Second arms use effort=low, the lowest listed effort. They still think. Do not file them as true-off.",
+  "probes": [
+    {"label": "fivechar-tiny", "id": "gen-1796150320-Qpz4GjmMxoHRO0ugGbYO", "http": 200, "finish": "length", "content": "", "reasoning_tokens": 16, "cost": 0.000116, "note": "cap eaten by reasoning; id confirmed, not a page"},
+    {"label": "default-no-temp", "id": "gen-1796150322-KpSCGF9GmsLPP3baf7s3", "http": 200, "finish": "stop", "content": "4", "reasoning_tokens": 55, "cost": 0.0002618, "s": 2.53},
+    {"label": "temp-0.7", "id": "gen-1796150324-7UiDvKRl5UtTRFnD5IFN", "http": 200, "finish": "stop", "content": "4", "reasoning_tokens": 48, "cost": 0.0002387, "note": "temperature absent from supported_parameters, still HTTP 200"},
+    {"label": "temp-0", "id": "gen-1796150326-CJLiamP8poGMVp1yK315", "http": 200, "finish": "stop", "content": "4", "reasoning_tokens": 78, "cost": 0.0003377},
+    {"label": "ctk-off", "id": "gen-1796150407-LowpwBbsfmWqFy0rceaB", "http": 200, "finish": "stop", "content": "4", "reasoning_tokens": 56, "cost": 0.000241},
+    {"label": "effort-none", "http": 400, "body": "Reasoning is mandatory for this endpoint and cannot be disabled."},
+    {"label": "enabled-false", "http": 400, "body": "Reasoning is mandatory for this endpoint and cannot be disabled."},
+    {"label": "effort-low", "id": "gen-1796150409-OCyafiZbPuNLo06ZuXCa", "http": 200, "finish": "stop", "content": "4", "reasoning_tokens": 76, "cost": 0.000301},
+    {"label": "include-reasoning-false", "id": "gen-1796150414-xIQPTU0I9FnylU8DHyvv", "http": 200, "finish": "stop", "content": "2 + 2 = 4", "reasoning_tokens": 58, "reasoning_len": 0, "cost": 0.000265, "note": "hides the string, still thinks"},
+    {"label": "tools-smoke", "http": 404, "body": "No endpoints found that support tool use."}
+  ]
+}

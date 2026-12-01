@@ -1,0 +1,36 @@
+{
+  "model_requested": "amazon/ergo-1.0",
+  "http_status": 200,
+  "elapsed_s": 69.31226078799227,
+  "error": null,
+  "usage": {
+    "prompt_tokens": 81,
+    "completion_tokens": 29863,
+    "total_tokens": 29944,
+    "cost": 0.098637,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.098637,
+      "upstream_inference_prompt_cost": 8.91e-05,
+      "upstream_inference_completions_cost": 0.0985479
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 17375,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "id": "gen-1796150590-iPmqDkeQPRiYALC9Ky2T",
+  "model_returned": "amazon/ergo-1.0",
+  "finish_reason": "stop",
+  "content_chars": 35275,
+  "reasoning_chars": 385,
+  "stream": true,
+  "reasoning_effort": "low"
+}
