@@ -490,6 +490,87 @@ async def run_benchmark(endpoint: str, model: str, tag: str, timeout: float = 12
                     # reasoning_indicators; do not add a broader token.
                     chat_kwargs.pop("chat_template_kwargs", None)
                     chat_kwargs["reasoning"] = {"effort": "low"}
+                elif ml == "z-ai/glm-5.4":
+                    # GLM-5.4 (2026-12-04): reasoning.mandatory=true.
+                    # Catalog efforts max/high/low, no none, default max.
+                    # effort=none not sent: mandatory, and none is not listed.
+                    # Smoke: hello at max_tokens=64 effort=low finishes length
+                    # with empty content and 64 reasoning tokens (cap eaten).
+                    # 2+2 at effort=low lands "4" with 0 reasoning tokens.
+                    # That is not true off. A fib prompt at effort=low still
+                    # spends 1 reasoning token. Bat-and-ball at effort=low
+                    # answers $0.05 with 4 reasoning tokens. Lowest listed
+                    # effort. Not true off. Pop the flag. Exact slug, before
+                    # any generic substring branch. glm is already in
+                    # reasoning_indicators; do not add a broader token. The
+                    # max arm is SMF_REASONING_EFFORT=max with --thinking on,
+                    # not this branch.
+                    chat_kwargs.pop("chat_template_kwargs", None)
+                    chat_kwargs["reasoning"] = {"effort": "low"}
+                elif ml == "google/gemini-4-hydrogen":
+                    # Gemini 4 Hydrogen (2026-11-18): reasoning.mandatory=true.
+                    # Catalog efforts xhigh/high/medium/low, default medium.
+                    # effort=none and enabled=false → HTTP 400. Smoke 2026-11-18:
+                    # default 2+2 finish=length empty content (60 rt burned);
+                    # effort=low alone still thinks (61 rt, finish=length);
+                    # effort=minimal still thinks (32 rt); ctk off alone still
+                    # thinks (35 rt). ctk off + effort=low lands content '4'
+                    # finish=stop at 26 rt on 2+2 — the lowest-LANDING arm.
+                    # Bat-and-ball at ctk+low answers $0.05 (117 rt — the model
+                    # always thinks some; analogue, not true off). Keep the
+                    # flag AND the effort. Exact slug — must sit BEFORE the
+                    # generic "gemini" branch below (first run shipped with
+                    # the generic payload; the visible output is identical, so
+                    # verify with payload_check AND an ordering check).
+                    # Do not add "gemini" to reasoning_indicators.
+                    chat_kwargs["reasoning"] = {"effort": "low"}
+                elif ml == "google/gemini-4-carbon":
+                    # Gemini 4 Carbon (2026-11-18): reasoning.mandatory=true.
+                    # Catalog efforts high/medium/low, default medium.
+                    # effort=none/enabled=false → HTTP 400. Smoke 2026-11-18:
+                    # default 2+2 lands '2 + 2 = 4' with 0 reasoning tokens;
+                    # effort=low lands '2 + 2 is 4.' with 0 reasoning tokens —
+                    # the low arm is the true-off-equivalent payload. ctk off
+                    # alone BURNS the cap (61 rt, empty content) — pop the
+                    # flag. Bat-and-ball at effort=low: $0.05 @0 rt.
+                    # Exact slug — must sit BEFORE the generic "gemini" branch
+                    # (the generic branch keeps the flag, which burns the cap).
+                    # Do not add "gemini" to reasoning_indicators.
+                    chat_kwargs.pop("chat_template_kwargs", None)
+                    chat_kwargs["reasoning"] = {"effort": "low"}
+                elif ml in ("openai/gpt-6.2-astra-pro", "openai/gpt-6.2-sol-pro"):
+                    # GPT-6.2 Astra Pro / Sol Pro (2026-11-18): reasoning
+                    # mandatory=true, efforts max/xhigh/high/medium/low,
+                    # default medium. effort=none → HTTP 400 (both).
+                    # Smoke 2026-11-18: default 2+2 lands content but ctk off
+                    # still thinks (astra 9 rt, sol 12 rt). effort=low lands
+                    # content '4' with 0 reasoning tokens on both; bat-and-ball
+                    # $0.05 @0 rt. Lowest listed effort = the off analogue
+                    # (same shape as GPT-6 Astra Pro's 2026-09-09 arm).
+                    # Note: astra bills ~1.6k prompt tokens on a 5-token probe
+                    # (billing quirk, not a hang). Exact slugs — no generic
+                    # gpt-6 branch exists; do not add gpt-6 to
+                    # reasoning_indicators (keeps max_tokens=1024).
+                    chat_kwargs.pop("chat_template_kwargs", None)
+                    chat_kwargs["reasoning"] = {"effort": "low"}
+                elif ml == "google/gemini-4-neon":
+                    # Gemini 4 Neon (2026-11-19): reasoning.mandatory=true.
+                    # Catalog efforts xhigh/high/medium/low, default medium.
+                    # effort=none → HTTP 400; ctk off (enable_thinking=false)
+                    # BURNS the cap (61 rt, finish=length, EMPTY content).
+                    # Default 2+2 lands '4' finish=stop at 24 rt — the model
+                    # thinks a little at defaults and lands. Michael's
+                    # directive 2026-11-19: run with DEFAULTS ON (no named
+                    # effort, no tweaks). So the thinking-off analogue IS the
+                    # default payload: pop the ctk flag, send NO reasoning
+                    # key. Do not copy the generic "gemini" branch
+                    # (effort=low) — that is not defaults. Exact slug — must
+                    # sit BEFORE the generic "gemini" branch (which keeps
+                    # nothing but adds effort=low). Do not add "gemini" to
+                    # reasoning_indicators (keeps max_tokens=1024).
+                    chat_kwargs.pop("chat_template_kwargs", None)
+                    # No reasoning key: catalog default (medium) applies.
+                    pass
                 elif "gemini-4-argon" in ml:
                     # Gemini 4 Argon (2026-10-13): default and
                     # enable_thinking=false both land content "4" with
@@ -559,6 +640,22 @@ async def run_benchmark(endpoint: str, model: str, tag: str, timeout: float = 12
                     # (`: OPENROUTER PROCESSING` then tokens) is the
                     # path that actually returns content.
                     chat_kwargs["stream"] = True
+                elif ml == "tencent/hy4-flash":
+                    # Hy4 Flash (2026-11-16): reasoning.mandatory=false,
+                    # default_enabled=true, catalog lists NO supported_efforts
+                    # and NO default_effort. Smoke 2026-11-16: default 2+2
+                    # thinks (53 reasoning tokens, Chinese-language
+                    # reasoning string); enable_thinking=false is IGNORED
+                    # (identical 53). effort=none lands content '4' with
+                    # reasoning='' and 0 reasoning tokens — a true off.
+                    # Bat-and-ball at none answers $0.05 correct. Ultra-budget
+                    # pricing ($0.035/$0.1405 per 1M). MUST sit before any
+                    # generic "hy4" branch — "hy4-flash" contains "hy4", and
+                    # the tencent/hy4 branch sends its own payload. Do not
+                    # add hy4-flash to reasoning_indicators ("hy4" is not
+                    # there either; keeps max_tokens=1024).
+                    chat_kwargs.pop("chat_template_kwargs", None)
+                    chat_kwargs["reasoning"] = {"effort": "none"}
                 elif "hy4" in ml:
                     # Hy4 preview (2026-09-09): effort=none and
                     # enabled=false both land content with
@@ -729,13 +826,70 @@ async def run_benchmark(endpoint: str, model: str, tag: str, timeout: float = 12
                     # reasoning string). effort=none lands content '4'
                     # with reasoning=None and 0 reasoning tokens — a true
                     # off. Bat-and-ball at effort=none answers $0.05
-                    # correct. Exact slug — "qwen" must not hit any
-                    # generic branch (none exists, but keep the exact
-                    # slug guard anyway). Do not add qwen4 to
+                    # correct. Exact slug. Smoke 2026-12-04 still true off:
+                    # effort=none on 2+2, fib, and bat-and-ball lands content
+                    # with 0 reasoning tokens. The xhigh arm is
+                    # SMF_REASONING_EFFORT=xhigh with --thinking on, not
+                    # this branch. Do not add qwen4 to
                     # reasoning_indicators (qwen3 is there; qwen4-max
                     # keeps max_tokens=1024).
                     chat_kwargs.pop("chat_template_kwargs", None)
                     chat_kwargs["reasoning"] = {"effort": "none"}
+                elif ml == "thinkingmachines/inkling-2-small":
+                    # Inkling 2 Small (2026-11-20): reasoning.mandatory=true.
+                    # Catalog efforts max/high/medium/low/minimal, no none,
+                    # default high. Smoke 2026-11-20: effort=none and
+                    # enabled=false → HTTP 400 ("Reasoning is mandatory for
+                    # this endpoint and cannot be disabled."). effort=low
+                    # lands content '4' with a visible 42-token reasoning
+                    # string (always thinks); effort=minimal lands '4' at
+                    # 59 reasoning tokens. Bat-and-ball at minimal answers
+                    # $0.05 with 76 reasoning tokens. Lowest listed effort.
+                    # Exact slug — do not add inkling or thinkingmachines to
+                    # reasoning_indicators (keeps max_tokens=1024).
+                    chat_kwargs.pop("chat_template_kwargs", None)
+                    chat_kwargs["reasoning"] = {"effort": "minimal"}
+                elif ml == "thinkingmachines/inkling-2-mini":
+                    # Inkling 2 Mini (2026-11-20): reasoning.mandatory=false,
+                    # default_enabled=true, efforts max/high/medium/low/minimal/none,
+                    # default high. Smoke 2026-11-20: effort=none lands content
+                    # with 0 reasoning tokens — a TRUE off (unlike Inkling 2
+                    # Small, which is mandatory). effort=minimal lands '4' at
+                    # 29 rt; default thinks (47 rt). Bat-and-ball at effort=none
+                    # NOT probed — the true-off arm is effort=none.
+                    # Exact slug — do not add inkling or thinkingmachines to
+                    # reasoning_indicators (keeps max_tokens=1024).
+                    chat_kwargs.pop("chat_template_kwargs", None)
+                    chat_kwargs["reasoning"] = {"effort": "none"}
+                elif ml == "amazon/ergo-1.0":
+                    # Amazon Ergo 1.0 (2026-12-01): reasoning.mandatory=true.
+                    # Catalog efforts max/xhigh/high/medium/low, no none,
+                    # default medium. effort=none and enabled=false are
+                    # HTTP 400 ("Reasoning is mandatory for this endpoint
+                    # and cannot be disabled."). enable_thinking=false
+                    # still thinks (56 reasoning tokens on 2+2).
+                    # effort=low lands content "4" but still thinks (76).
+                    # include_reasoning=false hides the string and still
+                    # bills reasoning tokens. Lowest listed effort. Not
+                    # true off. Pop the flag. Exact slug. Do not add
+                    # amazon or ergo to reasoning_indicators.
+                    chat_kwargs.pop("chat_template_kwargs", None)
+                    chat_kwargs["reasoning"] = {"effort": "low"}
+                elif ml == "minimax/minimax-m4":
+                    # MiniMax M4 (2026-12-03): reasoning.mandatory=true.
+                    # Catalog efforts max/xhigh/high/medium/low, no none,
+                    # default max. effort=none and enabled=false are HTTP 400
+                    # ("Reasoning is mandatory for this endpoint and cannot
+                    # be disabled."). enable_thinking=false is a false clean
+                    # on 2+2 and the bat-and-ball item (0 reasoning tokens)
+                    # but a fib prompt still spends 145-180 reasoning tokens.
+                    # effort=low still thinks (40 on fib, 12 on 2+2). Lowest
+                    # listed effort. Not true off. Pop the flag. Exact slug.
+                    # minimax is already in reasoning_indicators; do not add
+                    # a broader token. The max arm is SMF_REASONING_EFFORT=max
+                    # with --thinking on, not this branch.
+                    chat_kwargs.pop("chat_template_kwargs", None)
+                    chat_kwargs["reasoning"] = {"effort": "low"}
             elif thinking == "on":
                 # Explicit effort. Catalog default is not a recorded payload.
                 # SMF_REASONING_EFFORT=max is the reasoning-max arm. It is not
@@ -754,7 +908,17 @@ async def run_benchmark(endpoint: str, model: str, tag: str, timeout: float = 12
                     "reasoning=" + json.dumps(chat_kwargs.get("reasoning")),
                     "ctk=" + json.dumps(chat_kwargs.get("chat_template_kwargs")),
                     "model=" + model,
+                    "max_tokens=" + str(chat_kwargs.get("max_tokens")),
                 )
+                if os.environ.get("SMF_STOP_AFTER_PAYLOAD_CHECK") == "1":
+                    print("  payload_check_stop")
+                    return {
+                        "payload_check_only": True,
+                        "reasoning": chat_kwargs.get("reasoning"),
+                        "ctk": chat_kwargs.get("chat_template_kwargs"),
+                        "max_tokens": chat_kwargs.get("max_tokens"),
+                        "temperature": chat_kwargs.get("temperature"),
+                    }
 
             if use_completions:
                 # Apply chat template client-side, then use /v1/completions
