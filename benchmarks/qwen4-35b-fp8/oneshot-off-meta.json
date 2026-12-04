@@ -1,0 +1,28 @@
+{
+  "id": "chatcmpl-a05b28af3609aea1",
+  "http_status": 200,
+  "finish_reason": "stop",
+  "model_sent": "Qwen/Qwen4-35B-A3B-FP8",
+  "model_returned": "Qwen/Qwen4-35B-A3B-FP8",
+  "thinking": "off",
+  "enable_thinking": false,
+  "temperature": 0.7,
+  "top_p_sent": false,
+  "max_tokens": 65536,
+  "reasoning_effort_sent": null,
+  "wall_s": 224.15,
+  "first_chunk_s": 1.19,
+  "prompt_chars": 81,
+  "content_chars": 23765,
+  "reasoning_chars": 0,
+  "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 9232,
+    "completion_tokens": 9195,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "error": null,
+  "base_url": "http://spark-d369:8888/v1"
+}
