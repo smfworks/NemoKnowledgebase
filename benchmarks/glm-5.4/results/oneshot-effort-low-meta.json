@@ -1,0 +1,36 @@
+{
+  "model_requested": "z-ai/glm-5.4",
+  "http_status": 200,
+  "elapsed_s": 76.98948932101484,
+  "error": null,
+  "usage": {
+    "prompt_tokens": 26,
+    "completion_tokens": 27380,
+    "total_tokens": 27406,
+    "cost": 0.1205084,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.1205084,
+      "upstream_inference_prompt_cost": 3.64e-05,
+      "upstream_inference_completions_cost": 0.120472
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 19701,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "id": "gen-1796390434-olfv2Z5S9zNAgXcxj5h0",
+  "model_returned": "z-ai/glm-5.4",
+  "finish_reason": "stop",
+  "content_chars": 21076,
+  "reasoning_chars": 61350,
+  "stream": true,
+  "reasoning_effort": "low"
+}
