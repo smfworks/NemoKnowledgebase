@@ -1,0 +1,23 @@
+{
+  "id": "chatcmpl-CYq9XEc1couhS2B8boEOMHRS3O7bVZ1z",
+  "http": 200,
+  "finish": "stop",
+  "wall_s": 1.05,
+  "content": "2 + 2 = 4",
+  "content_chars": 9,
+  "reasoning_chars": 60,
+  "reasoning_head": "The user asks \"2+2\". Simple answer: 4.\n\nJust answer briefly.",
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 25,
+    "total_tokens": 53,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "message_keys": [
+    "role",
+    "content",
+    "reasoning_content"
+  ]
+}

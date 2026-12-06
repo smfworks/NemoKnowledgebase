@@ -1,0 +1,22 @@
+{
+  "id": "chatcmpl-HEj8xl3deEco4AvNyDtCFtQEoxCX1Syr",
+  "http": 200,
+  "finish": "stop",
+  "wall_s": 0.29,
+  "content": "$0.05",
+  "content_chars": 5,
+  "reasoning_chars": 0,
+  "reasoning_head": "",
+  "usage": {
+    "completion_tokens": 6,
+    "prompt_tokens": 63,
+    "total_tokens": 69,
+    "prompt_tokens_details": {
+      "cached_tokens": 59
+    }
+  },
+  "message_keys": [
+    "role",
+    "content"
+  ]
+}

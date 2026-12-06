@@ -1,0 +1,22 @@
+{
+  "id": "chatcmpl-WZxySR3NQOEZnWpAMkdPT3DpZMRxdsOE",
+  "http": 200,
+  "finish": "stop",
+  "wall_s": 1.09,
+  "content": "```python\ndef add_all(numbers):\n    total = 0\n    for n in numbers:\n        total += n\n    return total\n```",
+  "content_chars": 107,
+  "reasoning_chars": 0,
+  "reasoning_head": "",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 46,
+    "total_tokens": 79,
+    "prompt_tokens_details": {
+      "cached_tokens": 13
+    }
+  },
+  "message_keys": [
+    "role",
+    "content"
+  ]
+}

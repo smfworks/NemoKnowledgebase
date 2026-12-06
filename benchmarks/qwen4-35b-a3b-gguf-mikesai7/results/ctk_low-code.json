@@ -1,0 +1,23 @@
+{
+  "id": "chatcmpl-Lq3cEMTLZOnOQoK1XuWElt64IeRKrXmh",
+  "http": 200,
+  "finish": "stop",
+  "wall_s": 1.29,
+  "content": "```python\ndef add_all(numbers):\n    \"\"\"Return the sum of a list of integers.\"\"\"\n    return sum(numbers)\n```",
+  "content_chars": 107,
+  "reasoning_chars": 33,
+  "reasoning_head": "The user wants only the function.",
+  "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 45,
+    "total_tokens": 82,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "message_keys": [
+    "role",
+    "content",
+    "reasoning_content"
+  ]
+}

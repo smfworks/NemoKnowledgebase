@@ -1,0 +1,48 @@
+{
+  "arm": "on",
+  "model_requested": "Qwen4-35B-A3B",
+  "url": "http://100.124.193.49:8080/v1/chat/completions",
+  "http_status": 200,
+  "elapsed_s": 153.274843861931,
+  "first_byte_s": 0.7163809939520434,
+  "error": null,
+  "usage": {
+    "completion_tokens": 6121,
+    "prompt_tokens": 36,
+    "total_tokens": 6157,
+    "prompt_tokens_details": {
+      "cached_tokens": 13
+    }
+  },
+  "timings": {
+    "cache_n": 13,
+    "prompt_n": 23,
+    "prompt_ms": 234.43,
+    "prompt_per_token_ms": 10.192608695652174,
+    "prompt_per_second": 98.11031011389326,
+    "predicted_n": 6121,
+    "predicted_ms": 152926.309,
+    "predicted_per_token_ms": 24.987958986928106,
+    "predicted_per_second": 40.0192749044901,
+    "draft_n": 4988,
+    "draft_n_accepted": 3626
+  },
+  "id": "chatcmpl-WgmhgYnAH0Fx6YXC5dYTjb0887I9nU8A",
+  "model_returned": "Qwen4-35B-A3B",
+  "system_fingerprint": "b12966-8c5da94e7",
+  "finish_reason": "stop",
+  "content_chars": 13924,
+  "reasoning_chars": 2908,
+  "stream": true,
+  "chat_template_kwargs": {
+    "enable_thinking": true
+  },
+  "reasoning_effort_sent": null,
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0.0,
+  "seed": 20261206,
+  "max_tokens": 32768,
+  "prompt_bytes": 81
+}
