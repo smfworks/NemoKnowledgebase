@@ -1,0 +1,15 @@
+Create a single self-contained HTML file that renders a high-impact real-time 3D particle system that continuously morphs between famous strange attractors using Three.js from a CDN. Fully procedural.
+
+Requirements:
+- 80,000+ particles.
+- Smooth, continuous morphing between at least 5 classic strange attractors (Lorenz, Aizawa, Thomas, Halvorsen, Clifford or similar) with elegant easing — never abrupt switches.
+- Particles leave subtle motion trails via AfterimagePass or custom trail logic.
+- Strong UnrealBloomPass for a luminous, cinematic look.
+- Slow automatic camera orbit + full OrbitControls.
+- Color based on velocity and attractor type with smooth transitions (cool blues → warm oranges → electric purples).
+- Mouse interaction that attracts or repels nearby particles and temporarily influences the current attractor parameters.
+- Dark background with optional faint grid or starfield.
+- Simple UI to pause/resume morphing, adjust speed, and switch bloom intensity.
+- Performance optimized for 60 fps. The motion should feel alive, chaotic-yet-beautiful, and endlessly watchable.
+
+Output only the complete, ready-to-run HTML file with all JavaScript inline. Include comments describing the attractor switching and morphing system.

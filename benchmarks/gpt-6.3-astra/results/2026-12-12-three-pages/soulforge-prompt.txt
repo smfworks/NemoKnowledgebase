@@ -1,0 +1,17 @@
+Create a single self-contained HTML file that renders a captivating real-time 3D "Living Blade / Soul-Forge" scene using Three.js loaded from a CDN. No external assets, images, or models — everything must be procedural.
+
+Requirements:
+- 60,000–80,000 particles that begin as a chaotic molten swarm (bright orange-yellow with heat glow).
+- Over ~8–12 seconds the particles are smoothly guided by a custom force field / evolving attractor into the precise silhouette of a detailed longsword or elegant dagger floating in space.
+- Once formed, the blade shows flowing Damascus-style patterns created purely from particle density and shifting color gradients (molten orange → tempered steel blue-silver with warm edge highlights).
+- Subtle energy/soul lines or magnetic field particle trails pulse and flow along the length of the blade.
+- Occasional forging sparks emit from the blade and fade.
+- Strong bloom post-processing + subtle afterimage/motion trails.
+- Slow automatic camera orbit with smooth OrbitControls (user can still drag to inspect).
+- Dark void background with a soft volumetric light source illuminating the blade from above/side.
+- Color temperature transition from molten hot to cooler tempered metal with a faint inner glow.
+- Optional mouse interaction: moving the cursor near the blade "stokes the forge" (particles react with attraction/repulsion and temporary heat spikes).
+- High performance target (60 fps on a modern laptop). Include a simple UI overlay showing FPS and a button to restart the forging sequence.
+- Elegant, premium, almost magical craft aesthetic. Make the morphing and final form feel alive and intentional rather than random noise.
+
+Output only the complete, ready-to-run HTML file with all JavaScript inline. Include comments explaining the main particle system and morphing logic.

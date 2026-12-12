@@ -1,0 +1,36 @@
+{
+  "model_requested": "openai/gpt-6.3-astra",
+  "http_status": 200,
+  "elapsed_s": 181.67760669899872,
+  "error": null,
+  "usage": {
+    "prompt_tokens": 258,
+    "completion_tokens": 16382,
+    "total_tokens": 16640,
+    "cost": 0.657344,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.657344,
+      "upstream_inference_prompt_cost": 0.002064,
+      "upstream_inference_completions_cost": 0.65528
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 757,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "id": "gen-1797075147-d7zZAsqOt2rTZQo7Me04",
+  "model_returned": "openai/gpt-6.3-astra",
+  "finish_reason": "stop",
+  "content_chars": 60212,
+  "reasoning_chars": 0,
+  "stream": true,
+  "reasoning_effort": null
+}
