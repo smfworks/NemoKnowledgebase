@@ -1,0 +1,75 @@
+{
+  "id": "openai/gpt-6.3-astra",
+  "canonical_slug": "openai/gpt-6.3-astra-20261211",
+  "name": "OpenAI: GPT-6.3 Astra",
+  "created": 1796996550,
+  "context_length": 1050000,
+  "architecture": {
+    "modality": "text+image+file+audio->text",
+    "input_modalities": [
+      "file",
+      "image",
+      "text",
+      "audio"
+    ],
+    "output_modalities": [
+      "text"
+    ],
+    "tokenizer": "GPT",
+    "instruct_type": null
+  },
+  "pricing": {
+    "prompt": "0.000008",
+    "completion": "0.00004",
+    "web_search": "0.01",
+    "input_cache_read": "0.0000004",
+    "input_cache_write": "0.00001",
+    "overrides": [
+      {
+        "min_prompt_tokens": 272000,
+        "prompt": "0.000016",
+        "completion": "0.00006",
+        "input_cache_read": "0.0000008",
+        "input_cache_write": "0.00002"
+      }
+    ]
+  },
+  "top_provider": {
+    "context_length": 1050000,
+    "max_completion_tokens": 128000,
+    "is_moderated": true
+  },
+  "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "seed",
+    "structured_outputs",
+    "tool_choice",
+    "tools",
+    "verbosity"
+  ],
+  "default_parameters": {},
+  "reasoning": {
+    "mandatory": true,
+    "default_enabled": true,
+    "supported_efforts": [
+      "max",
+      "xhigh",
+      "high",
+      "medium",
+      "low"
+    ],
+    "default_effort": "medium"
+  },
+  "knowledge_cutoff": null,
+  "hugging_face_id": null,
+  "is_open_weight": false,
+  "expiration_date": null,
+  "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+  "links": {
+    "details": "/api/v1/models/openai/gpt-6.3-astra-20261211/endpoints"
+  }
+}

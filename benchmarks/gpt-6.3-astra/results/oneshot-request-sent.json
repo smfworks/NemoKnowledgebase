@@ -1,0 +1,15 @@
+{
+  "model": "openai/gpt-6.3-astra",
+  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+  "stream": true,
+  "max_tokens": 128000,
+  "temperature": 0.7,
+  "top_p": null,
+  "reasoning_effort": null,
+  "reasoning_field_sent": false,
+  "why_max_tokens": "reasoning.mandatory is true, so the first call uses top_provider.max_completion_tokens (128000), not 65536",
+  "temperature_in_supported_parameters": false,
+  "temperature_probe_http": 200,
+  "prompt_bytes": 81,
+  "prompt_source": "/home/mikesai1/workspace/glm53-flash-tests/01-most-beautiful-html/prompt.txt"
+}
