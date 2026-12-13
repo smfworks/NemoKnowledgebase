@@ -1,0 +1,27 @@
+Make a single self-contained HTML file that is a playable game. Output only the complete HTML file, with all JavaScript and CSS inline. No preamble, no markdown fence, no external images, models, or font files. A canvas or WebGL page is fine. Three.js from a CDN is allowed only if the page still runs if that script is slow.
+
+The player is the private in the scene below. The camera is their eyes. Their arms, hands, and rifle stay in the lower frame. They start inside the Higgins boat. When the ramp drops, they have to crawl and fight their way up the beach to the draw at the base of the bluffs.
+
+Crawling is the main movement. Standing or running in the open gets them hit. They can drop behind the shingle, wreckage, and sand ridges, then crawl forward in short bursts. The rifle is how they fight back at muzzle flashes on the bluffs. Hits on the player matter. Reaching the draw is the win. Too many hits is the loss. Show a simple way to restart.
+
+Use most of the scene below. Keep the boat, the water, the obstacles, the shingle, the wire, the smoke, the bluffs, and the overcast light. Do not add modern gear.
+
+SCENE:
+
+First-person POV, ultra-photorealistic, historically accurate D-Day Omaha Beach landing, June 6 1944, ~6:35–6:50 AM, Dog Green / Easy Green sector. Overcast gray morning light, rough Channel seas, cold gray-green water, smoke and mist.
+
+You are a young American infantry private (1st or 29th Infantry Division), olive-drab wool uniform soaked and heavy, M1 helmet with netting and scrim, life belt inflated, webbing and ammo pouches, M1 Garand rifle gripped in both hands. Your own arms, hands, and rifle barrel are visible in the lower frame at all times; the camera is your eyes with natural head bob, breathing sway, and slight shake.
+
+Sequence, continuous handheld first-person:
+
+1. Inside the steel LCVP (Higgins boat). Ramp drops with a heavy metallic clank. Water sprays over the gunwales. You see the packed men ahead of you, then the open ramp revealing the beach under fire.
+
+2. You step off into chest-deep, choppy water. Heavy gear pulls you down; water surges around your waist and chest. You wade forward, rifle held high, stumbling over the sandy bottom. Other soldiers around you wade or fall. Tracer fire and machine-gun bullets stitch the water surface with white splashes. An artillery shell explodes nearby, throwing a column of water and sand.
+
+3. You pass submerged and half-submerged German obstacles: Czech hedgehogs (three crossed steel beams), Belgian gates (Element C steel frames with mines), angled log ramps and posts tipped with Teller mines. Some are already twisted or burning from naval fire. A landing craft nearby is hit and lists, men jumping into the water.
+
+4. You reach the shallows and the shingle embankment (smooth pebbles and gravel bank). You drop low behind it for cover, then push up and charge across the open sand. Barbed wire and concertina wire ahead. Smoke from grass fires and explosions drifts across the beach. Bodies and wounded men are scattered. German machine-gun and rifle fire from the bluffs (100–170 ft high, grassy and scarred) rakes the beach. Muzzle flashes and concrete bunkers/pillboxes visible on the slopes. An 88mm or 75mm shell impacts with a sharp flash and dirt geyser.
+
+5. You run forward in short bursts, diving or dropping behind wreckage or sand ridges, then rising again, rifle ready. The bluffs and the narrow draws loom closer. Occasional other American soldiers charge or crawl alongside you. Continuous motion, realistic water physics, sand kick-up, fabric weight, metal and wood textures, filmic but modern high-detail photorealism, natural motion blur on fast movement, volumetric smoke and dust, no modern elements, no anachronisms.
+
+Lighting: flat, cool overcast daylight with strong contrast from explosions and muzzle flashes. Palette: desaturated olive, gray, khaki, wet sand, cold sea green, black smoke, orange-white flashes. Extreme material detail on wet wool, rusty steel, wet sand, water droplets, skin, and equipment.

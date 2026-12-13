@@ -1,0 +1,8 @@
+{
+  "model": "openai/gpt-6.3-astra",
+  "reasoning_effort": null,
+  "why_effort": "Michael did not name an effort on this ask. The high setting was only for the video brief.",
+  "temperature": 0.7,
+  "top_p": null,
+  "max_tokens": 128000
+}
