@@ -1,0 +1,16 @@
+{
+  "source": "usage.cost from the saved meta.json files and the stage1 JSON named below",
+  "sum_usage_cost": 7.372566,
+  "calls": [
+    {"name": "VELORA", "effort": null, "cost": 0.79188, "id": "gen-1797049293-WXN2VsUJNMgE9snpOF16"},
+    {"name": "157", "effort": null, "thinking": "on", "cost": 1.642552, "passed": 148, "total": 157, "file": "stage1_cal-gpt-6.3-astra-or-strict-v01-defaults_20261212_042133.json"},
+    {"name": "Soulforge", "effort": null, "cost": 0.609952, "id": "gen-1797075147-0yobXJwXGPCYMVKgWvqQ"},
+    {"name": "Chaos", "effort": null, "cost": 0.657344, "id": "gen-1797075147-d7zZAsqOt2rTZQo7Me04"},
+    {"name": "Aurelia", "effort": null, "cost": 0.6664, "id": "gen-1797075147-vp6tXANHbEOt7nfUpq83"},
+    {"name": "D-Day brief", "effort": "high", "cost": 0.10168, "id": "gen-1797118791-d2svmSrnDvx0Hys7ETH4"},
+    {"name": "Dog Green", "effort": null, "cost": 0.804496, "id": "gen-1797120292-GE2QibVmLdsdh55Jq29x"},
+    {"name": "Empty template", "effort": "xhigh", "cost": 0.058424, "id": "gen-1797122542-1ikLk1b52QOt4dkHvN6K"},
+    {"name": "Impeller draft", "effort": "xhigh", "cost": 1.154254, "id": "gen-1797131153-t6koXNRS31bHKGqhzX4S"},
+    {"name": "Impeller close", "effort": "xhigh", "cost": 0.885584, "id": "gen-1797133983-auU9i8bfNjdOrx0xvdTe"}
+  ]
+}
