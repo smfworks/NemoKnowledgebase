@@ -1,0 +1,16 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "probed_at_et": "2026-12-14T07:56:08-05:00",
+  "catalog_created_utc": "2026-12-14T12:23:00+00:00",
+  "returned_model_matched": true,
+  "notes": "effort=none is true off on this slug. unset and effort=high still think. enable_thinking=false is not required for the zero.",
+  "calls": [
+    {"label": "smoke-hello", "id": "gen-1797253247-854EecnIyFyIfTZuIym7", "http": 200, "finish": "stop", "wall_s": 5.2, "reasoning_tokens": 7, "reasoning_chars": 32, "cost": 0.00002085, "content_head": "Hello! How can-?I'm here to help. What would you like to do?"},
+    {"label": "2+2-unset", "id": "gen-1797253252-VdVUIeSgLXyEDAXEZcwB", "http": 200, "finish": "stop", "wall_s": 1.4, "reasoning_tokens": 9, "reasoning_chars": 30, "cost": 0.00001305, "content": "4"},
+    {"label": "2+2-none", "id": "gen-1797253253-QDBxNJQe2Gx0Ut0yEiDN", "http": 200, "finish": "stop", "wall_s": 1.6, "reasoning_tokens": 0, "reasoning_chars": 0, "cost": 0.00000315, "content": "4"},
+    {"label": "2+2-none-ctk", "id": "gen-1797253255-8R3Lw0fqoC2cAmaIcP5B", "http": 200, "finish": "stop", "wall_s": 1.6, "reasoning_tokens": 0, "reasoning_chars": 0, "cost": 0.00000315, "content": "4"},
+    {"label": "2+2-high", "id": "gen-1797253256-1jdn88RbY7qBx3CB4Y16", "http": 200, "finish": "stop", "wall_s": 1.7, "reasoning_tokens": 9, "reasoning_chars": 30, "cost": 0.00001305, "content": "4"},
+    {"label": "code-none", "id": "gen-1797253258-rMEWRTaSkSNh7jpitRBA", "http": 200, "finish": "stop", "wall_s": 1.6, "reasoning_tokens": 0, "reasoning_chars": 0, "cost": 0.0000252, "content_head": "def fib(n):"},
+    {"label": "bat-none", "id": "gen-1797253260-DKBUwUBE3XcNEMYcdivs", "http": 200, "finish": "stop", "wall_s": 1.6, "reasoning_tokens": 0, "reasoning_chars": 0, "cost": 0.0000081, "content": "0.05"}
+  ]
+}

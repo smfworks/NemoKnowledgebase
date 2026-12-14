@@ -1,0 +1,36 @@
+{
+  "model_requested": "deepseek/deepseek-v4.1-flash-1214",
+  "http_status": 200,
+  "elapsed_s": 44.390585607034154,
+  "error": null,
+  "usage": {
+    "prompt_tokens": 44,
+    "completion_tokens": 14368,
+    "total_tokens": 14412,
+    "cost": 0.0086274,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0086274,
+      "upstream_inference_prompt_cost": 6.6e-06,
+      "upstream_inference_completions_cost": 0.0086208
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 9534,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "id": "gen-1797253380-FuEInCwvhqmNNoLtBdG0",
+  "model_returned": "deepseek/deepseek-v4.1-flash-1214",
+  "finish_reason": "stop",
+  "content_chars": 15120,
+  "reasoning_chars": 32044,
+  "stream": true,
+  "reasoning_effort": null
+}
