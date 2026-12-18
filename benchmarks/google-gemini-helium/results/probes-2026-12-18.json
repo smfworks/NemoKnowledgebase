@@ -1,0 +1,665 @@
+[
+  {
+    "label": "hello_unset",
+    "payload": {
+      "model": "google/gemini-helium",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Say hello in five characters."
+        }
+      ],
+      "max_tokens": 64,
+      "temperature": 0.0
+    },
+    "http_status": 200,
+    "id": "gen-1797616467-fxAQ5v7mWSkGKtPyJsGX",
+    "model_returned": "google/gemini-helium",
+    "elapsed_s": 1.46,
+    "finish_reason": "length",
+    "content": "",
+    "reasoning_chars": 313,
+    "usage": {
+      "prompt_tokens": 40,
+      "completion_tokens": 64,
+      "total_tokens": 104,
+      "cost": 0.00054,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00054,
+        "upstream_inference_prompt_cost": 6e-05,
+        "upstream_inference_completions_cost": 0.00048
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 64,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "answer": null
+  },
+  {
+    "label": "math_unset_2plus2",
+    "payload": {
+      "model": "google/gemini-helium",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is 2+2? Answer with just the number."
+        }
+      ],
+      "max_tokens": 1024,
+      "temperature": 0.0
+    },
+    "http_status": 200,
+    "id": "gen-1797616469-wUN0Y9uETbuD7uwXJ8rO",
+    "model_returned": "google/gemini-helium",
+    "elapsed_s": 0.96,
+    "finish_reason": "stop",
+    "content": "4",
+    "reasoning_chars": 0,
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 38,
+      "total_tokens": 85,
+      "cost": 0.0003555,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003555,
+        "upstream_inference_prompt_cost": 7.05e-05,
+        "upstream_inference_completions_cost": 0.000285
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 36,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "answer": null
+  },
+  {
+    "label": "math_minimal",
+    "payload": {
+      "model": "google/gemini-helium",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is 2+2? Answer with just the number."
+        }
+      ],
+      "max_tokens": 1024,
+      "temperature": 0.0,
+      "reasoning": {
+        "effort": "minimal"
+      }
+    },
+    "http_status": 200,
+    "id": "gen-1797616470-oBZqqKuHYcqrYgUG24a6",
+    "model_returned": "google/gemini-helium",
+    "elapsed_s": 0.74,
+    "finish_reason": "stop",
+    "content": "4",
+    "reasoning_chars": 0,
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 2,
+      "total_tokens": 49,
+      "cost": 8.55e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.55e-05,
+        "upstream_inference_prompt_cost": 7.05e-05,
+        "upstream_inference_completions_cost": 1.5e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "answer": null
+  },
+  {
+    "label": "math_low",
+    "payload": {
+      "model": "google/gemini-helium",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is 2+2? Answer with just the number."
+        }
+      ],
+      "max_tokens": 1024,
+      "temperature": 0.0,
+      "reasoning": {
+        "effort": "low"
+      }
+    },
+    "http_status": 200,
+    "id": "gen-1797616470-LNVDJHRqz6c1aJGkYdD6",
+    "model_returned": "google/gemini-helium",
+    "elapsed_s": 0.69,
+    "finish_reason": "stop",
+    "content": "4",
+    "reasoning_chars": 0,
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 27,
+      "total_tokens": 74,
+      "cost": 0.000273,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000273,
+        "upstream_inference_prompt_cost": 7.05e-05,
+        "upstream_inference_completions_cost": 0.0002025
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 25,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "answer": null
+  },
+  {
+    "label": "math_medium",
+    "payload": {
+      "model": "google/gemini-helium",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is 2+2? Answer with just the number."
+        }
+      ],
+      "max_tokens": 1024,
+      "temperature": 0.0,
+      "reasoning": {
+        "effort": "medium"
+      }
+    },
+    "http_status": 200,
+    "id": "gen-1797616471-xBBEnEodnw0Eg18SZsAe",
+    "model_returned": "google/gemini-helium",
+    "elapsed_s": 0.68,
+    "finish_reason": "stop",
+    "content": "4",
+    "reasoning_chars": 0,
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 61,
+      "total_tokens": 108,
+      "cost": 0.000528,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000528,
+        "upstream_inference_prompt_cost": 7.05e-05,
+        "upstream_inference_completions_cost": 0.0004575
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 59,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "answer": null
+  },
+  {
+    "label": "math_high",
+    "payload": {
+      "model": "google/gemini-helium",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is 2+2? Answer with just the number."
+        }
+      ],
+      "max_tokens": 1024,
+      "temperature": 0.0,
+      "reasoning": {
+        "effort": "high"
+      }
+    },
+    "http_status": 200,
+    "id": "gen-1797616472-2QIm1rlDv6b6AbKoZgWf",
+    "model_returned": "google/gemini-helium",
+    "elapsed_s": 0.7,
+    "finish_reason": "stop",
+    "content": "4",
+    "reasoning_chars": 0,
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 42,
+      "total_tokens": 89,
+      "cost": 0.0003855,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003855,
+        "upstream_inference_prompt_cost": 7.05e-05,
+        "upstream_inference_completions_cost": 0.000315
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 40,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "answer": null
+  },
+  {
+    "label": "math_xhigh",
+    "payload": {
+      "model": "google/gemini-helium",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is 2+2? Answer with just the number."
+        }
+      ],
+      "max_tokens": 1024,
+      "temperature": 0.0,
+      "reasoning": {
+        "effort": "xhigh"
+      }
+    },
+    "http_status": 200,
+    "id": "gen-1797616472-WC9eU41jYwgKON6IHrU4",
+    "model_returned": "google/gemini-helium",
+    "elapsed_s": 0.91,
+    "finish_reason": "stop",
+    "content": "4",
+    "reasoning_chars": 0,
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 77,
+      "total_tokens": 124,
+      "cost": 0.000648,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000648,
+        "upstream_inference_prompt_cost": 7.05e-05,
+        "upstream_inference_completions_cost": 0.0005775
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 75,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "answer": null
+  },
+  {
+    "label": "math_ctk_off_only",
+    "payload": {
+      "model": "google/gemini-helium",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is 2+2? Answer with just the number."
+        }
+      ],
+      "max_tokens": 1024,
+      "temperature": 0.0,
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "http_status": 200,
+    "id": "gen-1797616473-7nKWj20gtoHAiRZ7Nm5q",
+    "model_returned": "google/gemini-helium",
+    "elapsed_s": 0.75,
+    "finish_reason": "stop",
+    "content": "4",
+    "reasoning_chars": 0,
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 75,
+      "total_tokens": 122,
+      "cost": 0.000633,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000633,
+        "upstream_inference_prompt_cost": 7.05e-05,
+        "upstream_inference_completions_cost": 0.0005625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 73,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "answer": null
+  },
+  {
+    "label": "math_minimal_ctk_off",
+    "payload": {
+      "model": "google/gemini-helium",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is 2+2? Answer with just the number."
+        }
+      ],
+      "max_tokens": 1024,
+      "temperature": 0.0,
+      "reasoning": {
+        "effort": "minimal"
+      },
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "http_status": 200,
+    "id": "gen-1797616474-STaIn4rCQwH9IItKH9qn",
+    "model_returned": "google/gemini-helium",
+    "elapsed_s": 1.12,
+    "finish_reason": "stop",
+    "content": "4",
+    "reasoning_chars": 0,
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 62,
+      "total_tokens": 109,
+      "cost": 0.0005355,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005355,
+        "upstream_inference_prompt_cost": 7.05e-05,
+        "upstream_inference_completions_cost": 0.000465
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 60,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "answer": null
+  },
+  {
+    "label": "math_minimal_cap64",
+    "payload": {
+      "model": "google/gemini-helium",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is 2+2? Answer with just the number."
+        }
+      ],
+      "max_tokens": 64,
+      "temperature": 0.0,
+      "reasoning": {
+        "effort": "minimal"
+      }
+    },
+    "http_status": 200,
+    "id": "gen-1797616475-lTM3jQSTb5X9JeZBgbdz",
+    "model_returned": "google/gemini-helium",
+    "elapsed_s": 0.7,
+    "finish_reason": "stop",
+    "content": "4",
+    "reasoning_chars": 0,
+    "usage": {
+      "prompt_tokens": 47,
+      "completion_tokens": 2,
+      "total_tokens": 49,
+      "cost": 8.55e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.55e-05,
+        "upstream_inference_prompt_cost": 7.05e-05,
+        "upstream_inference_completions_cost": 1.5e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "answer": null
+  },
+  {
+    "label": "coding_minimal",
+    "payload": {
+      "model": "google/gemini-helium",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Write a Python function fib(n) that returns the nth Fibonacci number. Output only a complete Python function, no prose."
+        }
+      ],
+      "max_tokens": 1024,
+      "temperature": 0.0,
+      "reasoning": {
+        "effort": "minimal"
+      }
+    },
+    "http_status": 200,
+    "id": "gen-1797616476-vJxzcfVg4zwZ3fwPHzkb",
+    "model_returned": "google/gemini-helium",
+    "elapsed_s": 0.96,
+    "finish_reason": "stop",
+    "content": "```python\ndef fib(n):\n  if n <= 0:\n    return 0\n  elif n == 1:\n    return 1\n  a, b = 0, 1\n  for _ in range(2, n + 1):\n    a, b = b, a + b\n  return b\n```",
+    "reasoning_chars": 0,
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 77,
+      "total_tokens": 136,
+      "cost": 0.000666,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000666,
+        "upstream_inference_prompt_cost": 8.85e-05,
+        "upstream_inference_completions_cost": 0.0005775
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "answer": null
+  },
+  {
+    "label": "batball_minimal",
+    "payload": {
+      "model": "google/gemini-helium",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?"
+        }
+      ],
+      "max_tokens": 2048,
+      "temperature": 0.0,
+      "reasoning": {
+        "effort": "minimal"
+      }
+    },
+    "http_status": 200,
+    "id": "gen-1797616477-6HreGdka7obXNLvkUvT3",
+    "model_returned": "google/gemini-helium",
+    "elapsed_s": 1.45,
+    "finish_reason": "stop",
+    "content": "The ball costs **5 cents ($0.05)**. \n\nHere is why:\nIf the ball costs $0.05, and the bat costs $1.00 more than the ball, then the bat costs $1.05. \n\n$0.05 (ball) + $1.05 (bat) = **$1.10** total.",
+    "reasoning_chars": 0,
+    "usage": {
+      "prompt_tokens": 68,
+      "completion_tokens": 82,
+      "total_tokens": 150,
+      "cost": 0.000717,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000717,
+        "upstream_inference_prompt_cost": 0.000102,
+        "upstream_inference_completions_cost": 0.000615
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "answer": null
+  },
+  {
+    "label": "coding_unset",
+    "payload": {
+      "model": "google/gemini-helium",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Write a Python function fib(n) that returns the nth Fibonacci number. Output only a complete Python function, no prose."
+        }
+      ],
+      "max_tokens": 1024,
+      "temperature": 0.0
+    },
+    "http_status": 200,
+    "id": "gen-1797616478-hddwXOVTOGN4xEHSmGuC",
+    "model_returned": "google/gemini-helium",
+    "elapsed_s": 2.01,
+    "finish_reason": "stop",
+    "content": "```python\ndef fib(n):\n    if n < 0:\n        raise ValueError(\"n must be non-negative\")\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n```",
+    "reasoning_chars": 324,
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 503,
+      "total_tokens": 562,
+      "cost": 0.003861,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.003861,
+        "upstream_inference_prompt_cost": 8.85e-05,
+        "upstream_inference_completions_cost": 0.0037725
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 436,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "answer": null
+  },
+  {
+    "label": "batball_unset",
+    "payload": {
+      "model": "google/gemini-helium",
+      "messages": [
+        {
+          "role": "user",
+          "content": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?"
+        }
+      ],
+      "max_tokens": 2048,
+      "temperature": 0.0
+    },
+    "http_status": 200,
+    "id": "gen-1797616480-8wmotyLRwKD4uhNAPuVM",
+    "model_returned": "google/gemini-helium",
+    "elapsed_s": 1.78,
+    "finish_reason": "stop",
+    "content": "The ball costs **$0.05** (5 cents).\n\nHere's why:\n* If the ball is **$0.05**, and the bat costs $1.00 more, then the bat is **$1.05**.\n* Together, $0.05 + $1.05 = **$1.10**. \n\n(The intuitive guess of $0.10 would mean the bat is $1.10, making the total $1.20.)",
+    "reasoning_chars": 0,
+    "usage": {
+      "prompt_tokens": 68,
+      "completion_tokens": 319,
+      "total_tokens": 387,
+      "cost": 0.0024945,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0024945,
+        "upstream_inference_prompt_cost": 0.000102,
+        "upstream_inference_completions_cost": 0.0023925
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 212,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "answer": null
+  }
+]

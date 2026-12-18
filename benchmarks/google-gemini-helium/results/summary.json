@@ -1,0 +1,281 @@
+{
+ "model": "google/gemini-helium",
+ "date": "2026-12-18",
+ "pages": [
+  {
+   "dir": "01-most-beautiful-html",
+   "title": "Aether \u2014 Studies in Living Light",
+   "gen_id": "gen-1797616729-jvFwaN1HWBSJIISpNTxT",
+   "finish": "stop",
+   "elapsed": 83.64,
+   "prompt_tokens": 47,
+   "completion_tokens": 31655,
+   "total_tokens": 31702,
+   "reasoning_tokens": 3386,
+   "cost": 0.237483,
+   "html_bytes": 77008,
+   "content_chars": 77019,
+   "reasoning_chars": 4586,
+   "effort": null
+  },
+  {
+   "dir": "02-living-blade",
+   "title": "Soul-Forge \u2014 Living Damascus Blade",
+   "gen_id": "gen-1797616729-x0lHpKkhms7w2MWsbvf9",
+   "finish": "stop",
+   "elapsed": 71.15,
+   "prompt_tokens": 418,
+   "completion_tokens": 25318,
+   "total_tokens": 25736,
+   "reasoning_tokens": 3507,
+   "cost": 0.190512,
+   "html_bytes": 63537,
+   "content_chars": 63540,
+   "reasoning_chars": 3618,
+   "effort": null
+  },
+  {
+   "dir": "03-attractor-swarm",
+   "title": "Strange Attractor Morph \u2014 90,000 Particle Field",
+   "gen_id": "gen-1797616729-1Ipo2Hvlnfv6grlprFk3",
+   "finish": "stop",
+   "elapsed": 91.31,
+   "prompt_tokens": 301,
+   "completion_tokens": 31657,
+   "total_tokens": 31958,
+   "reasoning_tokens": 10912,
+   "cost": 0.237879,
+   "html_bytes": 60877,
+   "content_chars": 60876,
+   "reasoning_chars": 13491,
+   "effort": null
+  },
+  {
+   "dir": "04-flower-of-life",
+   "title": "Sacred Flower of Life \u2014 Particle Mandala",
+   "gen_id": "gen-1797616729-p5EW3DdfGypuzaqRgKRG",
+   "finish": "stop",
+   "elapsed": 56.93,
+   "prompt_tokens": 572,
+   "completion_tokens": 20000,
+   "total_tokens": 20572,
+   "reasoning_tokens": 3724,
+   "cost": 0.150858,
+   "html_bytes": 47322,
+   "content_chars": 48636,
+   "reasoning_chars": 4406,
+   "effort": null
+  }
+ ],
+ "arms": {
+  "off": {
+   "file": "stage1_cal-gemini-helium-or-strict-v01-off_20261218_175849.json",
+   "tag": "cal-gemini-helium-or-strict-v01-off",
+   "timestamp": "20261218_180536",
+   "wall": 405.1,
+   "cost": 0.9283005,
+   "passed": 149,
+   "failed": 8,
+   "errors": 0,
+   "prompt_tokens": 32447,
+   "completion_tokens": 117284,
+   "reasoning_tokens": 84230,
+   "think_items": 87,
+   "finish": {
+    "stop": 153,
+    "length": 2
+   },
+   "categories": {
+    "math": {
+     "pass": null,
+     "total": null
+    },
+    "coding": {
+     "pass": null,
+     "total": null
+    },
+    "reasoning": {
+     "pass": null,
+     "total": null
+    },
+    "instruction": {
+     "pass": null,
+     "total": null
+    },
+    "prose": {
+     "pass": null,
+     "total": null
+    },
+    "writing": {
+     "pass": null,
+     "total": null
+    },
+    "tool_calling": {
+     "pass": null,
+     "total": null
+    }
+   },
+   "fails": [
+    [
+     "v3.math.expert.06",
+     "stop",
+     null
+    ],
+    [
+     "v3.math.expert.07",
+     "stop",
+     null
+    ],
+    [
+     "v3.math.frontier.11",
+     "stop",
+     null
+    ],
+    [
+     "v3.reasoning.frontier.07",
+     "length",
+     null
+    ],
+    [
+     "v3.instruction.expert.04",
+     "stop",
+     null
+    ],
+    [
+     "v3.prose.hard.04",
+     "stop",
+     null
+    ],
+    [
+     "v3.prose.expert.03",
+     "stop",
+     null
+    ],
+    [
+     "writing_creative",
+     "length",
+     null
+    ]
+   ],
+   "max_time": 0,
+   "mean_time": 0.0
+  },
+  "medium": {
+   "file": "stage1_cal-gemini-helium-or-strict-v01-medium_20261218_175849.json",
+   "tag": "cal-gemini-helium-or-strict-v01-medium",
+   "timestamp": "20261218_181304",
+   "wall": 853.4,
+   "cost": 2.1639405,
+   "passed": 144,
+   "failed": 13,
+   "errors": 0,
+   "prompt_tokens": 32447,
+   "completion_tokens": 282036,
+   "reasoning_tokens": 242933,
+   "think_items": 157,
+   "finish": {
+    "stop": 145,
+    "length": 10
+   },
+   "categories": {
+    "math": {
+     "pass": null,
+     "total": null
+    },
+    "coding": {
+     "pass": null,
+     "total": null
+    },
+    "reasoning": {
+     "pass": null,
+     "total": null
+    },
+    "instruction": {
+     "pass": null,
+     "total": null
+    },
+    "prose": {
+     "pass": null,
+     "total": null
+    },
+    "writing": {
+     "pass": null,
+     "total": null
+    },
+    "tool_calling": {
+     "pass": null,
+     "total": null
+    }
+   },
+   "fails": [
+    [
+     "v3.math.hard.05",
+     "length",
+     null
+    ],
+    [
+     "v3.math.expert.01",
+     "length",
+     null
+    ],
+    [
+     "v3.math.expert.02",
+     "length",
+     null
+    ],
+    [
+     "v3.math.expert.05",
+     "length",
+     null
+    ],
+    [
+     "v3.math.expert.06",
+     "stop",
+     null
+    ],
+    [
+     "v3.math.expert.07",
+     "stop",
+     null
+    ],
+    [
+     "v3.math.expert.08",
+     "length",
+     null
+    ],
+    [
+     "v3.math.frontier.09",
+     "length",
+     null
+    ],
+    [
+     "v3.math.frontier.11",
+     "length",
+     null
+    ],
+    [
+     "v3.reasoning.expert.05",
+     "length",
+     null
+    ],
+    [
+     "v3.reasoning.frontier.07",
+     "length",
+     null
+    ],
+    [
+     "v3.prose.hard.04",
+     "stop",
+     null
+    ],
+    [
+     "v3.prose.expert.03",
+     "stop",
+     null
+    ]
+   ],
+   "max_time": 0,
+   "mean_time": 0.0
+  }
+ }
+}
