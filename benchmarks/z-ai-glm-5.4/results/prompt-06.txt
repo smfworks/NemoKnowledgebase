@@ -1,0 +1,20 @@
+Create a single self-contained HTML file that renders a captivating, real-time 3D "Sacred Flower of Life Particle Mandala" using Three.js loaded from a CDN. Fully procedural — no external assets, images, or models.
+
+Core concept:
+70,000–100,000 particles form a living, three-dimensional Flower of Life sacred geometry structure. The classic overlapping circles pattern is realized in 3D as a volumetric, multi-layered mandala that continuously evolves.
+
+Requirements:
+- Particles are distributed across multiple concentric layers of overlapping spheres/circles arranged in the classic Flower of Life / Seed of Life geometry, with additional outer rings for depth.
+- The entire structure slowly rotates on multiple axes while gently "breathing" (subtle scale pulsing + slight radial expansion/contraction that feels organic and meditative).
+- Continuous, smooth morphing between refined variations of the Flower of Life pattern (tighter Seed of Life core, fuller multi-layer Flower of Life, and an expanded form that hints at Metatron’s Cube geometry) using parameter-driven positioning and an evolving force field. Transitions must be elegant and never abrupt.
+- Color system: particles colored by radial distance and layer, using a rich sacred geometry palette — warm gold and amber at the center, transitioning through soft white/silver, then into deep indigo, violet, and electric cyan on the outer rings. Colors gently shift and pulse over time.
+- Strong UnrealBloomPass with high threshold and intensity so the structure glows luminously. Subtle AfterimagePass or custom motion trails that enhance the sense of flowing energy without looking messy.
+- Additive blending on particles for an ethereal, light-based appearance.
+- Dark void background with a very soft radial gradient or faint volumetric light centered on the mandala.
+- Slow automatic camera orbit with smooth OrbitControls so the user can freely inspect the form.
+- Mouse/pointer interaction: moving near the mandala creates a gentle, localized repulsion or attraction that temporarily disturbs nearby particles, which then gracefully re-form into the geometry.
+- Simple overlay UI with controls for: morph speed, breathing intensity, bloom strength, and rotation speed. Include FPS counter.
+- Performance target: stable 60 fps on a modern laptop. Optimize particle count and shader usage accordingly.
+- Overall aesthetic: meditative, premium, luminous, and deeply satisfying to watch. It should feel like a living sacred artifact rather than random particles.
+
+Output only the complete, ready-to-run HTML file with all JavaScript inline. Include clear comments explaining the geometry generation, morphing system, and breathing logic.
