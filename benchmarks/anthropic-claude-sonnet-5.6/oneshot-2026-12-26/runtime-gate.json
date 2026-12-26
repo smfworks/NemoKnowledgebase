@@ -1,0 +1,57 @@
+{
+  "pageerrors": [],
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "result": {
+    "title": "SMF Works · Mobile Apps",
+    "doc_height": 6780,
+    "h1": "Little worlds\nfor real life.",
+    "links": [
+      "About SMF Works ↗ -> https://smfworks.com/",
+      "View on the App Store ↗ -> https://apps.apple.com/us/app/snaptray-pack-sort/id6849152726",
+      "Privacy Policy -> https://smfworks.com/snaptray/privacy",
+      "Support -> https://smfworks.com/snaptray/support",
+      "View on the App Store ↗ -> https://apps.apple.com/us/app/lifexp-real-life-rpg/id6849735148",
+      "Privacy Policy -> https://smfworks.com/lifexp/privacy",
+      "Support -> https://smfworks.com/lifexp/support",
+      "View on the App Store ↗ -> https://apps.apple.com/us/app/glassline-osint/id6849318443",
+      "Privacy Policy -> https://smfworks.com/glassline/privacy",
+      "Support -> https://smfworks.com/glassline/support",
+      "View on the App Store ↗ -> https://apps.apple.com/us/app/roamwrapped/id6850314613",
+      "Privacy Policy -> https://smfworks.com/roamwrapped/privacy",
+      "View on the App Store ↗ -> https://apps.apple.com/us/app/storybox-kids-story-player/id6850413139",
+      "Privacy Policy -> https://smfworks.com/storybox/privacy",
+      "View on the App Store ↗ -> https://apps.apple.com/us/app/shelfchef-scan-cook/id6850189025",
+      "Privacy Policy -> https://smfworks.com/shelfchef/privacy",
+      "Visit website ↗ -> https://smfwisdomforge.com/",
+      "Privacy Policy -> https://smfworks.com/wisdomforge/privacy",
+      "More from SMF Works ↗ -> https://smfworks.com/"
+    ],
+    "buttons": [],
+    "nav_items": [
+      "SMF WorksMobile Apps",
+      "Play",
+      "Explore",
+      "Home",
+      "Android",
+      "Contact",
+      "Explore the apps ↓",
+      "SnapTray",
+      "Glassline",
+      "LifeXP",
+      "RoamWrapped",
+      "StoryBox",
+      "ShelfChef",
+      "Wisdom Forge",
+      "SnapTray: Pack & SortPuzzle ga",
+      "LifeXP: Real-Life RPGHabits & ",
+      "Glassline OSINTOpen-source int",
+      "RoamWrappedTravel",
+      "StoryBox: Kids Story PlayerKid",
+      "ShelfChef: Scan & CookFood & c",
+      "SMF Wisdom ForgeBooks & learni"
+    ]
+  },
+  "url": "http://127.0.0.1:43169/smf-mobile-apps.html"
+}

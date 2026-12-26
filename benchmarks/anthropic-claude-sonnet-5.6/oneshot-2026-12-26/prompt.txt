@@ -1,0 +1,27 @@
+Create the most beautiful webpage you can for SMF Works Mobile Apps.
+
+Output one complete HTML document and nothing else. Self-contained: inline CSS, SVG, and JavaScript. No external fonts, no CDNs, no remote images. The only outbound links are the listing and site URLs given below.
+
+The webpage is the app directory for SMF Works, a human-AI research lab. SMF Works apps are on the Apple App Store, and Android apps for the Google Play Store are coming soon. The webpage lists the apps from the Apple App Store and Google Play Store, organized by category. Group the apps by category: choose a category for each app that fits what it does, and put every app listed below on the page.
+
+iOS apps today:
+
+1. SnapTray: Pack & Sort - "Pack it. Snap it. Satisfying." A packing puzzle built around the perfect fit. Drag chunky pieces into the tray, rotate them into place, and feel each one land with a crisp snap. Heavy cast-iron pieces won't rotate, fragile pieces crack next to heavy ones, color zones accept only the matching color, and locked cells shatter open once enough pieces are placed. Every level is guaranteed solvable. Twenty-five hand-built levels, with no timers and no rush. Requires iOS 17 or later. Install (App Store): https://apps.apple.com/us/app/snaptray-pack-sort/id6849152726 - Privacy Policy: https://smfworks.com/snaptray/privacy - Support: https://smfworks.com/snaptray/support
+
+2. Glassline OSINT - "OSINT map, watchlists, briefs." Brings public data from government and open-data sources into one place. A dark 3D telemetry globe with neon markers colored by category and clustering as you zoom, a time scrubber over the last 6, 24, or 72 hours, flow arcs that connect signals only when the data really links them, a hotspot tour, watchlists and triage, location briefs (nearby signals, weather alerts, travel advisories, aggregate crime counts where public data covers the area), and dossiers with captured public web pages as snapshots with a SHA-256 hash. Sources include the GDELT Project, USGS, the National Weather Service, SEC EDGAR, the Federal Register, U.S. Department of State and UK FCDO travel advice, UK Police, and city open-data portals. No account is needed, and there are no ads and no analytics. Requires iOS 26 or later. Install (App Store): https://apps.apple.com/us/app/glassline-osint/id6849318443 - Privacy Policy: https://smfworks.com/glassline/privacy - Support: https://smfworks.com/glassline/support
+
+3. LifeXP: Real-Life RPG - "Level up your real life." Turns habits, goals, and daily routines into an RPG you actually want to play. Pick a class, claim a first quest in seconds, and take on a 7-day challenge with no account or sign-up. Every day brings a new Daily Boss that takes damage as you finish quests, feeding six skill trees (Health, Career, Finance, Learning, Creativity, and Relationships). Built-in Focus Timer, guided Journal Pad, Sketch Canvas, and one-tap handoffs into the apps you already use. Every session is logged with time, XP, notes, or sketches, with 9:16 Story posters and 4:5 Activity Share Cards that keep private quests off the card by default. Private by default: quests and progress stay on your iPhone and sync only to your own private iCloud, with no ads, no tracking, and no analytics. Requires iOS 17 or later. Install (App Store): https://apps.apple.com/us/app/lifexp-real-life-rpg/id6849735148 - Privacy Policy: https://smfworks.com/lifexp/privacy - Support: https://smfworks.com/lifexp/support
+
+4. RoamWrapped - "Your Year in Travel, Wrapped." Your year of travel, wrapped in glass. Every city, trip, coffee shop and mile walked, mapped automatically from your photos and ready to share as cards and 60fps reels. Requires iOS 26 or later. Install (App Store): https://apps.apple.com/us/app/roamwrapped/id6850314613 - Privacy Policy: https://smfworks.com/roamwrapped/privacy
+
+5. StoryBox: Kids Story Player - "Kids Audiobooks & Story Studio." 30 multi-character studio audiobooks for bedtime, car rides and quiet time, plus a Story Studio that puts your child in the story. Requires iOS 26 or later. Install (App Store): https://apps.apple.com/us/app/storybox-kids-story-player/id6850413139 - Privacy Policy: https://smfworks.com/storybox/privacy
+
+6. ShelfChef: Scan & Cook - "Scan Fridge, Cook 3 Dinners." Point your camera at your fridge or pantry and get 3 real dinners in seconds - private, on-device, allergy-safe, with zero food waste. Requires iOS 26 or later. Install (App Store): https://apps.apple.com/us/app/shelfchef-scan-cook/id6850189025 - Privacy Policy: https://smfworks.com/shelfchef/privacy
+
+7. SMF Wisdom Forge - "Read, study and teach at home." Read free SMF Works books, keep a study streak, save notes and turn chapters into family lessons. Coming soon to the App Store (currently in App Review), so there is no install link yet. Website: https://smfwisdomforge.com/ - Privacy Policy: https://smfworks.com/wisdomforge/privacy
+
+Android apps: coming soon, Google Play install links not available yet.
+
+Contact: michael@smfworks.com. More from SMF Works: https://smfworks.com
+
+Use only these apps and these links. Do not invent any app, link, rating, download count, review, award, or price. Do not invent Google Play links.
