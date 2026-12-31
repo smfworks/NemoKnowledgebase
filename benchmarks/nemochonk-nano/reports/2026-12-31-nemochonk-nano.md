@@ -1,0 +1,14 @@
+# Scorecard: NemoChonk-Nano, 2026-12-31
+- Hardware / endpoint / engine version / quant: `http://10.0.0.19:8888/v1` (Spark-hosted, OpenAI-compatible). Model id `NemoChonk-Nano`, context 524,288.
+- Params (temperature, top_p, max_tokens, reasoning effort): temperature 0 (default for objective suites), max_tokens 4096, `chat_template_kwargs.enable_thinking=false` (thinking off), no reasoning effort field sent.
+- Seed policy: default (no seed sent). Serving is not deterministic; n>=3 required.
+- Suite, prompt-set sha256, credits: `strict_v01` Cold Iron profile, 157 tests across 7 suites (math, coding, reasoning, instruction, prose, writing, tool_calling). SMF Inference Standard v0.1.1.
+- Runs (n>=3): run 1 = 93/157 (59.2%), wall 591s; run 2 = 95/157 (60.5%), wall 636s; run 3 = 95/157 (60.5%), wall 576s. **Mean: 94.3/157 (60.1%)**, range 59.2%–60.5%.
+- Comparison model(s) and their mean/range: none yet — first model tested on this endpoint.
+- Variance notes / overlap verdict: n=3 complete. Scores are tight (59.2%–60.5%), no overlap issue since there's no comparison model yet. This is a baseline, not a winner.
+- Cost (from provider billing/usage records, not list price): local, no API cost.
+- Latency (TTFT, tokens/s per task): health check showed prefill ~387 tok/s, decode ~82.7 tok/s, MTP accept 60%. Per-test wall times ranged from 0.2s (fast fails) to 47s (long generations).
+- Notable failures (item ids): math suite 4/30 — most math items failed regex checks. prose.frontier.02 got 259 lines instead of 12. prose.frontier.03 got 40 stanzas instead of 1. instruction.frontier.03 got 54 lines instead of 6. writing_creative 0/5 keywords.
+- BLOCKED tasks (down endpoints): none — all 157 returned, 0 errors.
+- Judge (named, not under test) and blinding: objective regex/assertion evaluators, no LLM judge needed for this suite.
+- Recommendation: Three runs complete. NemoChonk-Nano averages **60.1%** (94.3/157) on Cold Iron, range 59.2%–60.5%. Strong at coding (76–90%) and tool use (100%), weak at math (10–13%). This is a solid baseline — good for coding and agentic work, not for math-heavy tasks. Scorecard saved at `~/NemoVault/scorecards/2026-12-31-nemochonk-nano.md`.
